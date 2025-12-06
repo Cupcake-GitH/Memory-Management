@@ -83,6 +83,3 @@ void destroy_storage(DataStorage* storage){
 	free(storage);
 	printf("[INFOR] System safety cleared!!!\n");
 }
-
-
-
